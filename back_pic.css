@@ -1,0 +1,30 @@
+h1{
+    color:rgb(15, 64, 64);
+    text-align: center;
+    
+}
+body{
+    background-image:url(../html/resume_cv/image/background_image.jpg);
+    background-repeat: repeat;
+
+}
+.parent{
+    width: 300px;
+    min-height: 100px;
+    background-color: cadetblue;
+    padding: 30px;
+    border: solid;
+    border-radius: 15px;
+    display:block;
+    justify-content:center;
+}
+.child{
+    width: 300px;
+    min-height: 200px;
+    justify-content: left;
+}
+.child p{
+    color:black;
+    background-color: blue;
+    padding-left: 10px;
+}
